@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BatuGuntingKertas</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <section class="hero">
+        <h1>Batu, Gunting, Kertas</h1>
+    </section>
+
+    <section class="choose">
+        <h4>Pilih!</h4>
+        <div class="btn-container">
+            <button onclick="game('batu')">Batu</button>
+            <button onclick="game('gunting')">Gunting</button>
+            <button onclick="game('kertas')">Kertas</button>
+        </div>
+    </section>
+
+    <section class="display">
+        <div class="player-choose">
+            <h4>Player Memilih:</h4>
+            <h3 class="display-player">-</h3>
+        </div>
+        <div class="bot-choose">
+            <h4>Komputer Memilih:</h4>
+            <h3 class="display-bot">-</h3>
+        </div>
+    </section>
+    <section class="result">
+        <h4>Hasilnya:</h4>
+        <h3 class="hasil">-</h3>
+    </section>
+    <section class="score">
+        <div class="skor-player-cont">
+            <h4>Skor Player:</h4>
+            <h3 class="playerScore">0</h3>
+        </div>
+        <div class="skor-bot-cont">
+            <h4>Skor Komputer:</h4>
+            <h3 class="botScore">0</h3>
+        </div>
+    </section>
+    <button onclick="reset()">Reset</button>
+</body>
+</html>
