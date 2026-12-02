@@ -21,6 +21,27 @@ section.choose {
     justify-content: center;
     align-items: center;
     height: 20vh;
+
+    .btn-container {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 1rem;
+
+        button {
+            color: white;
+            font-weight: 600;
+            border: none;
+            background-color: #6495ed;
+            padding: 10px 20px;
+            border-radius: 8px;
+            transition: all 0.3s ease;
+
+            &&:hover {
+                background-color: #5279c2;
+            }
+        }
+    }
 }
 
 section.display {
@@ -35,6 +56,18 @@ section.result {
     flex-direction: column;
     justify-content: center;
     align-items: center;
+
+    .hasil {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background-color: #6495ed;
+        color: white;
+        height: 3rem;
+        width: 15rem;
+        border-radius: 8px;
+    }
+
 }
 
 section.score {

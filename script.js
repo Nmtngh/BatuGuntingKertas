@@ -36,6 +36,14 @@ function game(pilihanPlayer) {
 function hasilPermainan(hasil) {
     displayResult.textContent = hasil
 
+    if(hasil === "Player Menang") {
+        displayResult.style.backgroundColor = "#00ff00"
+    } else if (hasil === "Komputer Menang") {
+        displayResult.style.backgroundColor = "#ff0000"
+    } else {
+        displayResult.style.backgroundColor = "#6495ed"
+    }
+
     return tambahSkor(hasil)
 }
 
@@ -65,5 +73,6 @@ function reset() {
     displayResult.textContent = '-'
     playerScore.textContent = '0'
     botScore.textContent = '0'
+    displayResult.style.backgroundColor = "#6495ed"
 }
 
