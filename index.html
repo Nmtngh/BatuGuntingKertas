@@ -1,50 +1,80 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="id">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>BatuGuntingKertas</title>
+    <meta name="description" content="Game klasik Batu Gunting Kertas melawan komputer. Pilih senjatamu dan kalahkan skor komputer!">
+    <meta name="theme-color" content="#03031b">
+    <title>Batu Gunting Kertas — Game Klasik</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🪨</text></svg>">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
     <script src="script.js" defer></script>
 </head>
 <body>
-    <section class="hero">
-        <h1>Batu, Gunting, Kertas</h1>
-    </section>
+    <main class="game">
+        <header class="hero">
+            <span class="hero-badge">🎮 Game Klasik</span>
+            <h1>Batu <span>Gunting</span> Kertas</h1>
+            <p class="tagline">Pilih senjatamu, kalahkan komputer, dan puncaki skor!</p>
+        </header>
 
-    <section class="choose">
-        <h4>Pilih!</h4>
-        <div class="btn-container">
-            <button onclick="game('batu')">Batu</button>
-            <button onclick="game('gunting')">Gunting</button>
-            <button onclick="game('kertas')">Kertas</button>
-        </div>
-    </section>
+        <section class="arena" aria-label="Area pertandingan">
+            <article class="player-card" data-side="player">
+                <span class="card-label">Kamu</span>
+                <div class="choice-display" data-side="player" aria-hidden="true">🙋</div>
+                <span class="display-player choice-name">-</span>
+            </article>
 
-    <section class="display">
-        <div class="player-choose">
-            <h4>Player Memilih:</h4>
-            <h3 class="display-player">-</h3>
-        </div>
-        <div class="bot-choose">
-            <h4>Komputer Memilih:</h4>
-            <h3 class="display-bot">-</h3>
-        </div>
-    </section>
-    <section class="result">
-        <h4>Hasilnya:</h4>
-        <h3 class="hasil">-</h3>
-    </section>
-    <section class="score">
-        <div class="skor-player-cont">
-            <h4>Skor Player:</h4>
-            <h3 class="playerScore">0</h3>
-        </div>
-        <div class="skor-bot-cont">
-            <h4>Skor Komputer:</h4>
-            <h3 class="botScore">0</h3>
-        </div>
-    </section>
-    <button class="reset-btn" onclick="reset()">Reset</button>
+            <div class="vs" aria-hidden="true"><span>VS</span></div>
+
+            <article class="player-card bot-card" data-side="bot">
+                <span class="card-label">Komputer</span>
+                <div class="choice-display" data-side="bot" aria-hidden="true">🤖</div>
+                <span class="display-bot choice-name">-</span>
+            </article>
+        </section>
+
+        <section class="result-wrap" aria-live="polite">
+            <h2 class="hasil">Pilih senjatamu untuk memulai!</h2>
+        </section>
+
+        <section class="controls" aria-label="Pilihan senjata">
+            <button type="button" class="choice-btn" data-choice="batu">
+                <kbd>1</kbd>
+                <span class="choice-emoji">🪨</span>
+                <span class="choice-label">Batu</span>
+            </button>
+            <button type="button" class="choice-btn" data-choice="gunting">
+                <kbd>2</kbd>
+                <span class="choice-emoji">✂️</span>
+                <span class="choice-label">Gunting</span>
+            </button>
+            <button type="button" class="choice-btn" data-choice="kertas">
+                <kbd>3</kbd>
+                <span class="choice-emoji">📄</span>
+                <span class="choice-label">Kertas</span>
+            </button>
+        </section>
+
+        <section class="scoreboard" aria-label="Papan skor">
+            <div class="score-chip">
+                <span class="score-label">Kamu</span>
+                <span class="playerScore score-value">0</span>
+            </div>
+            <span class="score-divider" aria-hidden="true">:</span>
+            <div class="score-chip">
+                <span class="score-label">Komputer</span>
+                <span class="botScore score-value">0</span>
+            </div>
+        </section>
+
+        <footer class="actions">
+            <button type="button" class="reset-btn">↻ Reset Skor</button>
+            <p class="hint">Tip: tekan <kbd>1</kbd> <kbd>2</kbd> <kbd>3</kbd> untuk memilih cepat.</p>
+        </footer>
+    </main>
 </body>
 </html>
